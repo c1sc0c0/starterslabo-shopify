@@ -25,14 +25,14 @@ git clone https://github.com/c1sc0c0/starterslabo-shopify.git .claude/skills/sta
 
 Start a new agent chat so the skill is picked up.
 
-Portal draft scripts (`create_draft_invoice.py` / `create_draft_expense.py`) are expected in a sibling `skills/` workspace (see [starterlabo-invoices](https://github.com/c1sc0c0/starterlabo-invoices) and [starterslabo-expenses](https://github.com/c1sc0c0/starterslabo-expenses)). Plan-only + paper PDF work without them.
+Portal draft scripts (`create_draft_invoice.py` / `create_draft_expense.py`) are expected in sibling skill folders (see [starterlabo-invoices](https://github.com/c1sc0c0/starterlabo-invoices) and [starterslabo-costs](https://github.com/c1sc0c0/starterslabo-costs)). Plan-only + paper PDF work without them.
 
 ## Setup
 
 ```bash
 cd /path/to/starterslabo-shopify
 cp .env.example .env   # never commit .env
-# Shopify: SHOPIFY_REBELCHALK_TOKEN or macOS Keychain (see SKILL.md)
+# Shopify: SHOPIFY_SHOP + SHOPIFY_TOKEN (or SHOPIFY_REBELCHALK_TOKEN); see SKILL.md
 # Portal + DO address + DOSSIER_NR + DO_BOOK_START in .env or environment
 ```
 
@@ -86,6 +86,7 @@ Copy the PDF into the numbered physical ONTVANGSTEN book. The PDF is a **copy-ai
 
 - [starterslabo-skills](https://github.com/c1sc0c0/starterslabo-skills) — index of all skills  
 - [starterlabo-invoices](https://github.com/c1sc0c0/starterlabo-invoices) — verkoopfactuur drafts  
+- [starterslabo-costs](https://github.com/c1sc0c0/starterslabo-costs) — onkostennota (Shopify Payments fees)  
 - [starterslabo-expenses](https://github.com/c1sc0c0/starterslabo-expenses) — aankoopfactuur SL  
 
 ## License

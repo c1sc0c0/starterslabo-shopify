@@ -1,9 +1,9 @@
 ---
 name: starterslabo-shopify
 description: >-
-  Sync Shopify (rebelchalk) paid B2C orders into mijn.starterslabo.be as
-  monthly dagontvangsten plus a separate onkostennota for Shopify Payments
-  fees. Use when the user mentions Shopify order, webshop sale, dagontvangsten
+  Sync Shopify paid B2C orders into mijn.starterslabo.be as monthly
+  dagontvangsten plus a separate onkostennota for Shopify Payments fees.
+  Use when the user mentions Shopify order, webshop sale, dagontvangsten
   from Shopify, or syncing shop sales into Starterslabo.
 ---
 
@@ -11,7 +11,7 @@ description: >-
 
 Unofficial. Not affiliated with Starterslabo or Shopify.
 
-Pull paid **B2C** orders from **rebelchalk.myshopify.com**, then keep **one** month pair of portal drafts:
+Pull paid **B2C** orders from your shop (`SHOPIFY_SHOP`), then keep **one** month pair of portal drafts:
 
 1. **Verkoop / dagontvangsten** — `SHOPIFY-DO-YYYYMM` — customer paid amount **incl. btw** (do not net the fee)
 2. **Onkostennota** — `SHOPIFY-FEE-YYYYMM` — Shopify Payments **fee** as a separate cost
@@ -32,7 +32,7 @@ Never invent B2B named invoices from this script. Company-on-order rows are skip
 
 ## Credentials
 
-- **Shopify:** `SHOPIFY_REBELCHALK_TOKEN` or Keychain `security find-generic-password -s scout_shopify_rebelchalk -a api -w`. Never print the token.
+- **Shopify:** `SHOPIFY_SHOP` plus `SHOPIFY_TOKEN` or `SHOPIFY_REBELCHALK_TOKEN`. Optional macOS Keychain via `SHOPIFY_KEYCHAIN_SERVICE`. Never print the token.
 - **Portal:** `STARTERSLABO_EMAIL` / `STARTERSLABO_PASSWORD` (skills `.env`). Never print the password.
 - **DO identity** (your address on the dagontvangsten-factuur):
 
